@@ -1,0 +1,353 @@
+/* Обложки */
+.photo-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--black);
+  --cover-focus: 50% 43%;
+}
+.photo-hero--home {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  min-height: calc(100vh - 64px);
+  min-height: clamp(35rem, calc(100svh - 64px), 62rem);
+  --cover-focus: 64% 32%;
+}
+.photo-hero--windows { --cover-focus: 60% 49%; }
+.hero-copy { position: relative; width: 100%; padding: 4rem 0; }
+.photo-hero .hero-photo { position: absolute; inset: 0 0 0 35%; pointer-events: none; }
+.photo-hero--home .hero-photo { left: 0; }
+.hero-photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--cover-focus);
+}
+.page-hero.photo-hero::after { content: none; }
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--black) 0%, rgba(26,26,24,.89) 19%,
+              rgba(26,26,24,.66) 34%, rgba(26,26,24,.10) 72%);
+}
+.photo-hero--home .hero-photo::after {
+  background: linear-gradient(90deg, rgba(16,16,14,.96) 0%, rgba(19,18,16,.83) 32%,
+              rgba(19,18,16,.68) 46%, rgba(19,18,16,.09) 77%),
+              linear-gradient(0deg, rgba(15,14,13,.37), transparent 55%);
+}
+.photo-hero p, .photo-hero .breadcrumbs a { color: rgba(255,255,255,.86); }
+.photo-hero .breadcrumbs .current { color: rgba(255,255,255,.73); }
+.photo-hero .breadcrumbs a:hover { color: #efb651; }
+.photo-hero--home .btn-outline { border-color: rgba(255,255,255,.68); }
+@media (min-width: 861px) and (max-width: 1150px) {
+  .photo-hero .lead { max-width: 53vw; }
+  .photo-hero .hero-photo::after {
+    background: linear-gradient(90deg, var(--black), rgba(26,26,24,.75) 35%, rgba(26,26,24,.12) 85%);
+  }
+  .photo-hero--home .hero-photo::after {
+    background: linear-gradient(90deg, rgba(16,16,14,.96), rgba(16,16,14,.74) 51%, rgba(16,16,14,.13) 93%);
+  }
+}
+@media (max-width: 860px) {
+  .photo-hero {
+    --photo-height: clamp(15rem, 52vw, 23rem);
+    padding: calc(var(--photo-height) - 3.5rem) 0 3rem;
+  }
+  .photo-hero--home {
+    --photo-height: clamp(19rem, 72vw, 28rem);
+    min-height: 0;
+    padding-bottom: 3.5rem;
+  }
+  .hero-copy { padding: 0; }
+  .photo-hero .hero-photo { inset: 0 0 auto; height: var(--photo-height); }
+  .photo-hero .hero-photo::after {
+    background: linear-gradient(180deg, transparent 25%, rgba(26,26,24,.19) 45%,
+                rgba(26,26,24,.88) 78%, var(--black));
+  }
+}
+@media (max-width: 460px) {
+  .photo-hero h1 { font-size: clamp(1.85rem, 8.7vw, 2.4rem); }
+}
+
+/* Снимки остаются в исходных пропорциях. Положение в превью задаёт --focus. */
+.photo-grid {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  gap: clamp(4px, .5vw, 8px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.home-metal, .home-windows {
+  max-width: 40rem;
+  justify-self: center;
+  aspect-ratio: 1.35;
+  grid-template-rows: 1.07fr 1fr;
+}
+.home-metal { grid-template-columns: 1.1fr 1fr; }
+.home-metal .work-photo:first-child { grid-row: span 2; }
+.home-windows { aspect-ratio: auto; grid-template-rows: auto auto; }
+.home-windows .work-photo:first-child { grid-column: span 2; }
+/* Верхнее фото монтажа показываем целиком при любой ширине блока. */
+.home-windows .work-photo:first-child img {
+  position: static;
+  height: auto;
+  object-fit: contain;
+  transform: none;
+}
+.home-windows .work-photo:not(:first-child) { width: 100%; aspect-ratio: 1.6; }
+.work-section { background: var(--black); }
+.work-section .wrap > h2 { color: white; margin-bottom: 2rem; }
+.metal-works {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+  grid-template-areas:
+    "wicket gates rails"
+    "wicket fence furniture"
+    "canopy stair gazebo"
+    "canopy enclosure gazebo";
+  aspect-ratio: 9 / 8;
+}
+.window-works { grid-template-rows: repeat(2, minmax(0, 1fr)); aspect-ratio: 1.86; }
+.work-photo {
+  background: var(--black-soft);
+  display: block;
+  min-height: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.work-photo img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--focus, center);
+  transition: transform .4s ease;
+}
+.work-photo:focus-visible { outline: 3px solid #ffbf54; outline-offset: -3px; z-index: 1; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .work-photo:hover img { transform: scale(1.035); }
+}
+@media (max-width: 700px) {
+  .metal-works {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(6, minmax(0, 1fr));
+    grid-template-areas:
+      "wicket gates"
+      "wicket rails"
+      "fence furniture"
+      "canopy gazebo"
+      "canopy gazebo"
+      "stair enclosure";
+    aspect-ratio: 1 / 2;
+  }
+  .window-works {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    aspect-ratio: 1 / 2.2;
+  }
+}
+@media (max-width: 480px) {
+  .home-metal { aspect-ratio: 1.22; }
+  .home-windows .work-photo:not(:first-child) { aspect-ratio: 1.38; }
+}
+
+/* Просмотр оригинала */
+html.photos-open, html.photos-open body { overflow: hidden; }
+.photo-viewer {
+  width: 100%; max-width: none;
+  height: 100%; height: 100dvh; max-height: none;
+  margin: auto;
+  padding: max(.75rem, env(safe-area-inset-top)) max(.75rem, env(safe-area-inset-right))
+           max(.75rem, env(safe-area-inset-bottom)) max(.75rem, env(safe-area-inset-left));
+  background: rgba(12,12,11,.97);
+  color: white;
+  border: 0;
+}
+.photo-viewer::backdrop { background: rgba(12,12,11,.72); }
+.photo-viewer[open] {
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: 3rem minmax(0,1fr) 3rem;
+  grid-template-rows: auto minmax(0,1fr) auto;
+  grid-template-areas: ". count close" "prev picture next" ". caption .";
+  align-items: center;
+}
+.photo-viewer button {
+  display: grid;
+  place-items: center;
+  width: 2.875rem; height: 2.875rem;
+  color: #fff; background: #282825;
+  border: 1px solid #656561; border-radius: 50%;
+  cursor: pointer;
+}
+.photo-viewer button:hover, .photo-viewer button:focus-visible { color: #efb651; border-color: currentColor; }
+.photo-viewer button svg { width: 23px; height: 23px; }
+.photo-viewer [data-close] { grid-area: close; justify-self: end; }
+.photo-viewer [data-prev] { grid-area: prev; }
+.photo-viewer [data-next] { grid-area: next; justify-self: end; }
+.photo-viewer [data-count] { grid-area: count; text-align: center; font-size: .875rem; color: #dcdad3; }
+.photo-viewer [data-caption] { grid-area: caption; text-align: center; line-height: 1.4; font-size: 1rem; }
+.photo-viewer img {
+  grid-area: picture;
+  min-width: 0; min-height: 0; height: 100%; width: 100%;
+  object-fit: contain;
+  touch-action: pan-y pinch-zoom;
+  cursor: zoom-out;
+}
+@media (max-width: 720px) {
+  .photo-viewer[open] {
+    grid-template-areas: ". count close" "picture picture picture" "prev caption next";
+    gap: .6rem;
+  }
+  .photo-viewer [data-caption] { font-size: .875rem; }
+}
+@media (max-height: 480px) {
+  .photo-viewer[open] {
+    grid-template-areas: "prev picture next" ". caption .";
+    grid-template-rows: minmax(0,1fr) auto;
+    padding-block: .4rem;
+  }
+  .photo-viewer [data-close] { position: absolute; right: .75rem; top: .4rem; }
+  .photo-viewer [data-count] { display: none; }
+  .photo-viewer [data-caption] { font-size: .875rem; }
+}
+
+/* Витая труба на главной */
+.home-tube {
+  max-width: 40rem;
+  justify-self: center;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 2fr) minmax(0, 3fr);
+  aspect-ratio: 11 / 10;
+}
+
+/* Страница «Витая труба» */
+.tube-about .two-col > div, .tube-specs .two-col > div { min-width: 0; }
+.tube-about h2 { margin-bottom: 1rem; }
+.tube-about .two-col > div > p {
+  color: var(--text-mid);
+  font-size: .95rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+.tube-about .work-photo { align-self: stretch; }
+.tube-specs { background: var(--white); }
+.tube-specs .two-col { align-items: center; }
+.tube-specs .work-photo { width: 100%; aspect-ratio: 4 / 3; }
+.tube-specs h2 { margin-bottom: 1.5rem; }
+.tube-features {
+  display: grid;
+  gap: .85rem;
+  font-size: .9rem;
+  line-height: 1.5;
+  color: var(--text-mid);
+}
+.tube-features > div {
+  display: flex;
+  align-items: baseline;
+  gap: .55em;
+  overflow-wrap: anywhere;
+}
+/* Пунктир заполняет только промежуток между названием и значением. */
+.tube-features > div::after {
+  content: "";
+  flex: 1 0 1.25em;
+  border-bottom: 1px dashed #b5afa3;
+}
+.tube-features dd {
+  order: 1;
+  color: var(--black);
+  font-weight: 500;
+  text-align: right;
+}
+.tube-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.75rem;
+}
+.tube-tags span {
+  padding: .4rem 1rem;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: .78rem;
+  font-weight: 500;
+}
+@media (max-width: 900px) {
+  .tube-about .two-col, .tube-specs .two-col {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.75rem;
+  }
+  .tube-about .work-photo {
+    width: 100%;
+    max-width: 28rem;
+    justify-self: center;
+    aspect-ratio: 3 / 4;
+  }
+  .tube-specs .work-photo { max-width: 40rem; justify-self: center; }
+}
+@media (max-width: 400px) {
+  .tube-features { font-size: .85rem; }
+  .tube-features > div { gap: .35em; }
+  .tube-tags { gap: .5rem; }
+  .tube-tags span { padding-inline: .75rem; }
+}
+
+/* Дополнительные фотографии ковки */
+.work-gallery,
+.work-batch,
+.work-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(4px, .5vw, 8px);
+}
+.work-gallery > template,
+.work-more[hidden],
+.work-more button[hidden] { display: none; }
+.work-row { grid-template-columns: var(--columns); }
+.work-row .work-photo {
+  width: 100%;
+  aspect-ratio: var(--ratio);
+  scroll-margin-top: 76px;
+}
+@media (max-width: 700px) {
+  .work-row.has-wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .work-row .is-wide { grid-column: 1 / -1; }
+  .work-row.has-wide .work-photo:not(.is-wide) { aspect-ratio: 3 / 4; }
+  .work-row.detail-row .work-photo:not(.is-wide) { aspect-ratio: .965; }
+}
+.work-more {
+  position: relative;
+  text-align: center;
+  overflow-anchor: none;
+}
+.work-more button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: .85rem;
+  margin-top: clamp(1.25rem, 3vw, 2rem);
+  min-height: 48px;
+  max-width: 100%;
+  padding-inline: clamp(1rem, 4vw, 1.8rem);
+  font-family: inherit;
+  line-height: 1.35;
+  border-color: rgba(239,182,81,.74);
+}
+.work-more button svg { flex-shrink: 0; color: #efb651; }
+.work-more button:is(:hover,:focus-visible) {
+  background: rgba(239,182,81,.08);
+  color: #efb651;
+  border-color: currentColor;
+}
+.work-more button:focus-visible { outline: 2px solid #efb651; outline-offset: 4px; }
+.work-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
