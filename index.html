@@ -3,6 +3,15 @@
 <head>
   <title>СтройЯрд - Кованые изделия, витая труба, пластиковые окна</title>
   <meta charset="UTF-8">
+  <link rel="canonical" href="https://stroyyard.ru/">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <script>
+    if (location.pathname === "/index.html" || location.pathname === "/index") {
+      history.replaceState(history.state, "", "/" + location.search + location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Производство кованых изделий, витой трубы и пластиковых окон в с. Сеченово. ИП Лутохин С.И. Работаем с 2007 года.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -115,13 +124,13 @@
 
 <nav class="site-nav">
   <div class="wrap">
-    <a href="index.html" class="nav-logo">Строй<span>Ярд</span></a>
+    <a href="/" class="nav-logo">Строй<span>Ярд</span></a>
     <ul class="nav-links">
-      <li><a href="index.html" class="active">Главная</a></li>
-      <li><a href="forging.html">Ковка</a></li>
-      <li><a href="tube.html">Витая труба</a></li>
-      <li><a href="windows.html">Окна</a></li>
-      <li><a href="contacts.html" class="nav-cta">Контакты</a></li>
+      <li><a href="/" class="active">Главная</a></li>
+      <li><a href="/kovka">Ковка</a></li>
+      <li><a href="/vitaya-truba">Витая труба</a></li>
+      <li><a href="/plastikovyye-okna">Окна</a></li>
+      <li><a href="/kontakty" class="nav-cta">Контакты</a></li>
     </ul>
     <button class="burger" id="burger" aria-label="Меню">
       <span></span><span></span><span></span>
@@ -129,11 +138,11 @@
   </div>
 </nav>
 <nav class="mobile-menu" id="mobile-menu">
-  <a href="index.html" data-page="index">Главная</a>
-  <a href="forging.html" data-page="forging">Ковка</a>
-  <a href="tube.html" data-page="tube">Витая труба</a>
-  <a href="windows.html" data-page="windows">Окна</a>
-  <a href="contacts.html" data-page="contacts" class="nav-cta">Контакты</a>
+  <a href="/" data-page="index">Главная</a>
+  <a href="/kovka" data-page="forging">Ковка</a>
+  <a href="/vitaya-truba" data-page="tube">Витая труба</a>
+  <a href="/plastikovyye-okna" data-page="windows">Окна</a>
+  <a href="/kontakty" data-page="contacts" class="nav-cta">Контакты</a>
 </nav>
 
 <!-- ═══ HERO ═══════════════════════════════════════════════════════ -->
@@ -153,8 +162,8 @@
         Собственное производство с 2007 года. Работаем по вашему эскизу - или разработаем дизайн сами. Выезжаем по Сеченовскому р-ну и области.
       </p>
       <div class="btn-pair">
-        <a href="forging.html" class="btn btn-gold">Смотреть работы</a>
-        <a href="contacts.html" class="btn btn-outline">Связаться</a>
+        <a href="/kovka" class="btn btn-gold">Смотреть работы</a>
+        <a href="/kontakty" class="btn btn-outline">Связаться</a>
       </div>
     </div>
   </div>
@@ -179,7 +188,7 @@
           <li>Любое изделие по вашему эскизу</li>
         </ul>
         <p style="font-size:0.82rem;color:var(--text-light);margin-bottom:1.5rem;">Цена - по запросу, зависит от сложности и объёма.</p>
-        <a href="forging.html" class="btn btn-gold">Подробнее о ковке →</a>
+        <a href="/kovka" class="btn btn-gold">Подробнее о ковке →</a>
       </div>
 
       <div class="photo-grid home-metal" data-photos role="group" aria-label="Кованые изделия">
@@ -241,7 +250,7 @@
           <li>Из вашего металла - принимаем</li>
           <li>Стоимость и наличие - по телефону</li>
         </ul>
-        <a href="tube.html" class="btn btn-outline-dark">Подробнее о трубе →</a>
+        <a href="/vitaya-truba" class="btn btn-outline-dark">Подробнее о трубе →</a>
       </div>
 
     </div>
@@ -265,8 +274,8 @@
           <li>От 1 000 ₽</li>
         </ul>
         <div class="window-actions">
-          <a href="contacts.html" class="btn btn-gold">Записаться на замер</a>
-          <a href="windows.html" class="btn btn-outline-dark">Подробнее →</a>
+          <a href="/kontakty" class="btn btn-gold">Записаться на замер</a>
+          <a href="/plastikovyye-okna" class="btn btn-outline-dark">Подробнее →</a>
         </div>
       </div>
 
@@ -394,7 +403,7 @@
         <h3 class="contact-heading">График</h3>
         <p style="font-size:0.95rem;color:#fff;margin-bottom:0.25rem;margin-top:0.5rem;">Пн-Вс, 08:00-19:00</p>
         <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);">Связь до 20:00</p>
-        <a href="contacts.html" style="display:inline-block;margin-top:0.75rem;font-size:0.82rem;color:var(--gold);">Все контакты →</a>
+        <a href="/kontakty" style="display:inline-block;margin-top:0.75rem;font-size:0.82rem;color:var(--gold);">Все контакты →</a>
       </div>
 
     </div>
@@ -411,10 +420,10 @@
       <div class="footer-col">
         <h4>Направления</h4>
         <ul>
-          <li><a href="forging.html">Кованые изделия</a></li>
-          <li><a href="tube.html">Витая труба</a></li>
-          <li><a href="windows.html">Пластиковые окна</a></li>
-          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="/kovka">Кованые изделия</a></li>
+          <li><a href="/vitaya-truba">Витая труба</a></li>
+          <li><a href="/plastikovyye-okna">Пластиковые окна</a></li>
+          <li><a href="/kontakty">Контакты</a></li>
         </ul>
       </div>
       <div class="footer-col">

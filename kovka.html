@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+<head>
+  <title>Кованые изделия - СтройЯрд</title>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://stroyyard.ru/kovka">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <script>
+    if (location.pathname === "/kovka.html") {
+      history.replaceState(history.state, "", "/kovka" + location.search + location.hash);
+    }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/photos.css">
+  <script src="js/photos.js" defer></script>
+
+</head>
+<body>
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="/" class="nav-logo">Строй<span>Ярд</span></a>
+    <ul class="nav-links">
+      <li><a href="/" data-page="index">Главная</a></li>
+      <li><a href="/kovka" data-page="forging" class="active">Ковка</a></li>
+      <li><a href="/vitaya-truba" data-page="tube">Витая труба</a></li>
+      <li><a href="/plastikovyye-okna" data-page="windows">Окна</a></li>
+      <li><a href="/kontakty" data-page="contacts" class="nav-cta">Контакты</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="mobile-menu" id="mobile-menu">
+  <a href="/" data-page="index">Главная</a>
+  <a href="/kovka" data-page="forging">Ковка</a>
+  <a href="/vitaya-truba" data-page="tube">Витая труба</a>
+  <a href="/plastikovyye-okna" data-page="windows">Окна</a>
+  <a href="/kontakty" data-page="contacts" class="nav-cta">Контакты</a>
+</nav>
+
+<div class="page-hero photo-hero photo-hero--metal">
+  <div class="hero-photo" aria-hidden="true">
+      <img src="img/photos/azhurnye-vorota.jpg"
+             srcset="img/photos/azhurnye-vorota-500.webp 500w, img/photos/azhurnye-vorota-920.webp 920w, img/photos/azhurnye-vorota.jpg 1600w"
+             sizes="(max-width: 860px) 100vw, 65vw"
+             width="1600" height="1458" alt="" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <nav class="breadcrumbs">
+      <a href="/">Главная</a>
+      <span class="sep">/</span>
+      <span class="current">Кованые изделия</span>
+    </nav>
+    <h1>Кованые изделия<br>любой сложности</h1>
+    <p class="lead">Производим на собственном оборудовании. Беремся за нестандартные проекты - если нет эскиза, разработаем сами.</p>
+  </div>
+</div>
+
+<!-- CATALOGUE -->
+<section style="background:var(--cream);">
+  <div class="wrap">
+    <h2 style="margin-bottom:0.65rem;">Что изготавливаем</h2>
+    <p class="lead">Весь ассортимент - по эскизу заказчика или по нашим типовым решениям.</p>
+    <div class="cards cards-3col">
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="4" y1="34" x2="36" y2="34"/>
+          <line x1="8" y1="34" x2="8" y2="14"/>
+          <line x1="20" y1="34" x2="20" y2="14"/>
+          <line x1="32" y1="34" x2="32" y2="14"/>
+          <path d="M4 14 Q20 6 36 14"/>
+          <circle cx="8" cy="14" r="2.5" fill="none" stroke="currentColor"/>
+          <circle cx="20" cy="9" r="2.5" fill="none" stroke="currentColor"/>
+          <circle cx="32" cy="14" r="2.5" fill="none" stroke="currentColor"/>
+        </svg>
+        <h3>Ограждения и перила</h3>
+        <p>Для лестниц, балконов, террас, уличных площадок. Классика, модерн, минимализм - любое сечение.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="4" y="8" width="32" height="24" rx="1"/>
+          <line x1="20" y1="8" x2="20" y2="32"/>
+          <path d="M7 14 Q13 18 20 14 Q27 10 33 14"/>
+          <path d="M7 21 Q13 25 20 21 Q27 17 33 21"/>
+          <path d="M7 28 Q13 32 20 28 Q27 24 33 28"/>
+          <circle cx="13" cy="21" r="2.5" fill="currentColor" stroke="none" opacity="0.4"/>
+        </svg>
+        <h3>Ворота и калитки</h3>
+        <p>Распашные и откатные. Декоративный орнамент, кованые стойки из витой трубы, сварное заполнение.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="4" y1="34" x2="36" y2="34"/>
+          <line x1="7" y1="34" x2="7" y2="12"/>
+          <line x1="33" y1="34" x2="33" y2="12"/>
+          <line x1="13" y1="34" x2="13" y2="12"/>
+          <line x1="20" y1="34" x2="20" y2="12"/>
+          <line x1="27" y1="34" x2="27" y2="12"/>
+          <line x1="4" y1="12" x2="36" y2="12"/>
+          <line x1="4" y1="20" x2="36" y2="20"/>
+          <line x1="4" y1="28" x2="36" y2="28"/>
+        </svg>
+        <h3>Заборы</h3>
+        <p>Секционные на фундаменте или столбах. Декоративные навершия, кованые ригели, любая высота.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="4" y1="36" x2="36" y2="36"/>
+          <line x1="8" y1="36" x2="8" y2="24"/>
+          <line x1="32" y1="36" x2="32" y2="24"/>
+          <line x1="4" y1="24" x2="36" y2="24"/>
+          <path d="M2 24 L20 10 L38 24"/>
+          <line x1="20" y1="10" x2="20" y2="24"/>
+        </svg>
+        <h3>Навесы</h3>
+        <p>Над входом, парковкой, террасой. Кованая несущая конструкция под любое кровельное покрытие.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="4" y1="28" x2="36" y2="28"/>
+          <line x1="4" y1="32" x2="36" y2="32"/>
+          <line x1="8" y1="32" x2="8" y2="36"/>
+          <line x1="32" y1="32" x2="32" y2="36"/>
+          <path d="M8 28 Q8 18 14 16 Q20 14 26 16 Q32 18 32 28"/>
+        </svg>
+        <h3>Садовая мебель</h3>
+        <p>Скамейки, столики, качели, подставки для цветов. Дачные и парковые конструкции.</p>
+      </div>
+      <div class="card" style="background:#fff8ec;">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M10 36 L20 8 L30 36"/>
+          <path d="M13 28 L27 28"/>
+          <circle cx="20" cy="8" r="3" fill="currentColor" stroke="none" opacity="0.4"/>
+          <line x1="15" y1="36" x2="15" y2="40"/>
+          <line x1="20" y1="36" x2="20" y2="40"/>
+          <line x1="25" y1="36" x2="25" y2="40"/>
+        </svg>
+        <h3>По вашему эскизу</h3>
+        <p>Нестандартный проект? Пришлите идею или набросок - реализуем. Эскиз разработаем бесплатно.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="work-section" aria-labelledby="work-title">
+  <div class="wrap">
+    <h2 id="work-title">Выполненные работы</h2>
+    <div id="metal-gallery" class="work-gallery" data-photos role="group" aria-label="Примеры художественной ковки">
+      <div class="photo-grid metal-works">
+        <a class="work-photo" href="img/photos/kalitka.jpg" style="grid-area:wicket;--focus:50% 48%" aria-label="Увеличить фото. Ажурная калитка между кирпичными столбами">
+          <img src="img/photos/kalitka.jpg"
+               srcset="img/photos/kalitka-500.webp 500w, img/photos/kalitka-920.webp 920w, img/photos/kalitka.jpg 1360w"
+               sizes="(max-width: 700px) 46vw, (max-width: 1160px) 31vw, 350px"
+               width="1360" height="1600" alt="Ажурная калитка между кирпичными столбами" loading="lazy" decoding="async">
+        </a>
+        <a class="work-photo" href="img/photos/vorota.jpg" style="grid-area:gates;--focus:50% 34%" aria-label="Увеличить фото. Зелёные ворота с коваными навершиями">
+          <img src="img/photos/vorota.jpg"
+               srcset="img/photos/vorota-500.webp 500w, img/photos/vorota-920.webp 920w, img/photos/vorota.jpg 1920w"
+               sizes="(max-width: 700px) 46vw, (max-width: 1160px) 31vw, 350px"
+               width="1920" height="1440" alt="Зелёные ворота с коваными навершиями" loading="lazy" decoding="async">
+        </a>
+        <a class="work-photo" href="img/photos/perila-kryltsa.jpg" style="grid-area:rails;--focus:50% 42%" aria-label="Увеличить фото. Перила деревянного крыльца с кованой виноградной лозой">
+          <img src="img/photos/perila-kryltsa.jpg"
+               srcset="img/photos/perila-kryltsa-500.webp 500w, img/photos/perila-kryltsa-920.webp 920w, img/photos/perila-kryltsa.jpg 1920w"
+               sizes="(max-width: 700px) 46vw, (max-width: 1160px) 31vw, 350px"
+               width="1920" height="1440" alt="Перила деревянного крыльца с кованой виноградной лозой" loading="lazy" decoding="async">
+        </a>
+        <a class="work-photo" href="img/photos/zabor.jpg" style="grid-area:fence;--focus:50% 55%" aria-label="Увеличить фото. Секционный забор с коваными дугами">
+          <img src="img/photos/zabor.jpg"
+               srcset="img/photos/zabor-500.webp 500w, img/photos/zabor-920.webp 920w, img/photos/zabor.jpg 1600w"
+               sizes="(max-width: 700px) 46vw, (max-width: 1160px) 31vw, 350px"
+               width="1600" height="1200" alt="Секционный забор с коваными дугами" loading="lazy" decoding="async">
+        </a>
+        <a class="work-photo" href="img/photos/sadovaya-mebel.jpg" style="grid-area:furniture;--focus:50% 49%" aria-label="Увеличить фото. Садовый стол и скамьи на кованых основаниях">
+          <img src="img/photos/sadovaya-mebel.jpg"
+               srcset="img/photos/sadovaya-mebel-500.webp 500w, img/photos/sadovaya-mebel-920.webp 920w, img/photos/sadovaya-mebel.jpg 1920w"
+               sizes="(max-width: 700px) 46vw, (max-width: 1160px) 31vw, 350px"
+               width="1920" height="1440" alt="Садовый стол и скамьи на кованых основаниях" loading="lazy" decoding="async">
+        </a>
+        <a class="work-photo" href="img/photos/naves.jpg" style="grid-area:canopy;--focus:50% 60%" aria-label="Увеличить фото. Арочный навес с орнаментом над калиткой">
+          <img src="img/photos/naves.jpg"
+               width="780" height="1040" alt="Арочный навес с орнаментом над калиткой" loading="lazy" decoding="async">
+        </a>
+        <a class="work-photo" href="img/photos/perila-na-zakate.jpg" style="grid-area:stair;--focus:50% 34%" aria-label="Увеличить фото. Кованые перила на каменной лестнице в вечернем свете">
+          <img src="img/photos/perila-na-zakate.jpg"
+               srcset="img/photos/perila-na-zakate-500.webp 500w, img/photos/perila-na-zakate-920.webp 920w, img/photos/perila-na-zakate.jpg 1920w"
+               sizes="(max-width: 700px) 46vw, (max-width: 1160px) 31vw, 350px"
+               width="1920" height="1440" alt="Кованые перила на каменной лестнице в вечернем свете" loading="lazy" decoding="async">
+        </a>
+        <a class="work-photo" href="img/photos/sadovaya-besedka.jpg" style="grid-area:gazebo;--focus:55% 47%" aria-label="Увеличить фото. Садовая беседка с коваными ограждениями">
+          <img src="img/photos/sadovaya-besedka.jpg"
+               srcset="img/photos/sadovaya-besedka-500.webp 500w, img/photos/sadovaya-besedka-920.webp 920w, img/photos/sadovaya-besedka.jpg 1440w"
+               sizes="(max-width: 700px) 46vw, (max-width: 1160px) 31vw, 350px"
+               width="1440" height="1920" alt="Садовая беседка с коваными ограждениями" loading="lazy" decoding="async">
+        </a>
+        <a class="work-photo" href="img/photos/ograzhdenie.jpg" style="grid-area:enclosure;--focus:50% 53%" aria-label="Увеличить фото. Секционное ограждение с золотистыми завитками">
+          <img src="img/photos/ograzhdenie.jpg"
+               srcset="img/photos/ograzhdenie-500.webp 500w, img/photos/ograzhdenie-920.webp 920w, img/photos/ograzhdenie.jpg 1920w"
+               sizes="(max-width: 700px) 46vw, (max-width: 1160px) 31vw, 350px"
+               width="1920" height="1440" alt="Секционное ограждение с золотистыми завитками" loading="lazy" decoding="async">
+        </a>
+      </div>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.09739fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/azhurnye-vorota.jpg" style="--ratio:1.09739" aria-label="Увеличить фото. Ажурные распашные ворота с растительным орнаментом">
+              <img src="img/photos/azhurnye-vorota.jpg"
+                   srcset="img/photos/azhurnye-vorota-500.webp 500w, img/photos/azhurnye-vorota-920.webp 920w, img/photos/azhurnye-vorota.jpg 1600w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 38vw, 441px"
+                   width="1600" height="1458" alt="Ажурные распашные ворота с растительным орнаментом" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-11.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Домик для колодца с коваными опорами и двускатной крышей">
+              <img src="img/photos/kovka-11.jpg"
+                   srcset="img/photos/kovka-11-450.webp 450w, img/photos/kovka-11.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 26vw, 301px"
+                   width="1440" height="1920" alt="Домик для колодца с коваными опорами и двускатной крышей" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-12.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Лестничные перила с золотистыми листьями">
+              <img src="img/photos/kovka-12.jpg"
+                   srcset="img/photos/kovka-12-450.webp 450w, img/photos/kovka-12.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 26vw, 301px"
+                   width="1440" height="1920" alt="Лестничные перила с золотистыми листьями" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.75fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-13.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Тёмная калитка с арочным верхом и золотистым узором">
+              <img src="img/photos/kovka-13.jpg"
+                   srcset="img/photos/kovka-13-450.webp 450w, img/photos/kovka-13.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Тёмная калитка с арочным верхом и золотистым узором" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-14.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Беседка с синим навесом, деревянным столом и скамьями">
+              <img src="img/photos/kovka-14.jpg"
+                   srcset="img/photos/kovka-14-450.webp 450w, img/photos/kovka-14.jpg 1260w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1260" height="1680" alt="Беседка с синим навесом, деревянным столом и скамьями" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-15.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Кованое ограждение с виноградной лозой на деревянной веранде">
+              <img src="img/photos/kovka-15.jpg"
+                   srcset="img/photos/kovka-15-600.webp 600w, img/photos/kovka-15.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Кованое ограждение с виноградной лозой на деревянной веранде" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-16.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Зелёные ворота и калитка между кирпичными столбами">
+              <img src="img/photos/kovka-16.jpg"
+                   srcset="img/photos/kovka-16-600.webp 600w, img/photos/kovka-16.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Зелёные ворота и калитка между кирпичными столбами" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-17.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Садовая арка из металла с ажурным орнаментом">
+              <img src="img/photos/kovka-17.jpg"
+                   srcset="img/photos/kovka-17-450.webp 450w, img/photos/kovka-17.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Садовая арка из металла с ажурным орнаментом" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-18.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Деревянные ступени на чёрном металлическом каркасе">
+              <img src="img/photos/kovka-18.jpg"
+                   srcset="img/photos/kovka-18-450.webp 450w, img/photos/kovka-18.jpg 900w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="900" height="1200" alt="Деревянные ступени на чёрном металлическом каркасе" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-19.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Двустворчатые ворота и калитка с коваными пиками">
+              <img src="img/photos/kovka-19.jpg"
+                   srcset="img/photos/kovka-19-600.webp 600w, img/photos/kovka-19.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Двустворчатые ворота и калитка с коваными пиками" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-20.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Перила наружной лестницы в лучах заката">
+              <img src="img/photos/kovka-20.jpg"
+                   srcset="img/photos/kovka-20-450.webp 450w, img/photos/kovka-20.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Перила наружной лестницы в лучах заката" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-21.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Мангал с полукруглой крышей и боковыми полками">
+              <img src="img/photos/kovka-21.jpg"
+                   srcset="img/photos/kovka-21-450.webp 450w, img/photos/kovka-21.jpg 1200w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1200" height="1600" alt="Мангал с полукруглой крышей и боковыми полками" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.75fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-22.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Кованые ограждения и узор по краю крыши беседки">
+              <img src="img/photos/kovka-22.jpg"
+                   srcset="img/photos/kovka-22-450.webp 450w, img/photos/kovka-22.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Кованые ограждения и узор по краю крыши беседки" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-23.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Навес с кованым узором и полкой для дров">
+              <img src="img/photos/kovka-23.jpg"
+                   srcset="img/photos/kovka-23-450.webp 450w, img/photos/kovka-23.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Навес с кованым узором и полкой для дров" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-24.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Садовый стол и скамьи с деревянными сиденьями">
+              <img src="img/photos/kovka-24.jpg"
+                   srcset="img/photos/kovka-24-600.webp 600w, img/photos/kovka-24.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Садовый стол и скамьи с деревянными сиденьями" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-25.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Перила террасы с крупными завитками">
+              <img src="img/photos/kovka-25.jpg"
+                   srcset="img/photos/kovka-25-600.webp 600w, img/photos/kovka-25.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Перила террасы с крупными завитками" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-26.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Зелёная калитка с золотистыми листьями">
+              <img src="img/photos/kovka-26.jpg"
+                   srcset="img/photos/kovka-26-450.webp 450w, img/photos/kovka-26.jpg 1260w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1260" height="1680" alt="Зелёная калитка с золотистыми листьями" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-27.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Деревянная скамья с коваными подлокотниками и спинкой">
+              <img src="img/photos/kovka-27.jpg"
+                   srcset="img/photos/kovka-27-450.webp 450w, img/photos/kovka-27.jpg 1260w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1260" height="1680" alt="Деревянная скамья с коваными подлокотниками и спинкой" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-28.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Коричневые ворота с арочным верхом и декоративными пиками">
+              <img src="img/photos/kovka-28.jpg"
+                   srcset="img/photos/kovka-28-600.webp 600w, img/photos/kovka-28.jpg 1040w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1040" height="780" alt="Коричневые ворота с арочным верхом и декоративными пиками" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-29.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Садовая беседка с двускатной крышей и деревянными скамьями">
+              <img src="img/photos/kovka-29.jpg"
+                   srcset="img/photos/kovka-29-450.webp 450w, img/photos/kovka-29.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Садовая беседка с двускатной крышей и деревянными скамьями" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-30.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Арочный навес с металлическими полками">
+              <img src="img/photos/kovka-30.jpg"
+                   srcset="img/photos/kovka-30-450.webp 450w, img/photos/kovka-30.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Арочный навес с металлическими полками" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.75fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-31.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Трёхъярусная деревянная этажерка на кованом каркасе">
+              <img src="img/photos/kovka-31.jpg"
+                   srcset="img/photos/kovka-31-450.webp 450w, img/photos/kovka-31.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Трёхъярусная деревянная этажерка на кованом каркасе" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-32.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Полукруглый навес над крыльцом кирпичного дома">
+              <img src="img/photos/kovka-32.jpg"
+                   srcset="img/photos/kovka-32-450.webp 450w, img/photos/kovka-32.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Полукруглый навес над крыльцом кирпичного дома" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-33.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Широкий бордовый навес с коваными опорами во дворе">
+              <img src="img/photos/kovka-33.jpg"
+                   srcset="img/photos/kovka-33-600.webp 600w, img/photos/kovka-33.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Широкий бордовый навес с коваными опорами во дворе" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-34.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Мангал на кованой подставке с боковыми полками">
+              <img src="img/photos/kovka-34.jpg"
+                   srcset="img/photos/kovka-34-600.webp 600w, img/photos/kovka-34.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Мангал на кованой подставке с боковыми полками" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-35.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Калитка с крупными спиралями и золотистой отделкой">
+              <img src="img/photos/kovka-35.jpg"
+                   srcset="img/photos/kovka-35-450.webp 450w, img/photos/kovka-35.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Калитка с крупными спиралями и золотистой отделкой" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-36.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Беседка с металлическим каркасом и скамьями в саду">
+              <img src="img/photos/kovka-36.jpg"
+                   srcset="img/photos/kovka-36-450.webp 450w, img/photos/kovka-36.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Беседка с металлическим каркасом и скамьями в саду" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-37.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Ажурная накладка с золотистой монограммой над входом">
+              <img src="img/photos/kovka-37.jpg"
+                   srcset="img/photos/kovka-37-600.webp 600w, img/photos/kovka-37.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Ажурная накладка с золотистой монограммой над входом" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-38.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Арочный навес над двором за воротами">
+              <img src="img/photos/kovka-38.jpg"
+                   srcset="img/photos/kovka-38-450.webp 450w, img/photos/kovka-38.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Арочный навес над двором за воротами" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-39.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Навес с фигурной рамой и подставкой под казан">
+              <img src="img/photos/kovka-39.jpg"
+                   srcset="img/photos/kovka-39-450.webp 450w, img/photos/kovka-39.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Навес с фигурной рамой и подставкой под казан" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.75fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-40.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Калитка с коваными пиками между кирпичными столбами">
+              <img src="img/photos/kovka-40.jpg"
+                   srcset="img/photos/kovka-40-450.webp 450w, img/photos/kovka-40.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Калитка с коваными пиками между кирпичными столбами" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-41.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Чёрные перила на кирпичном крыльце">
+              <img src="img/photos/kovka-41.jpg"
+                   srcset="img/photos/kovka-41-450.webp 450w, img/photos/kovka-41.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Чёрные перила на кирпичном крыльце" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-42.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Мангал с изогнутым козырьком и декоративной решёткой">
+              <img src="img/photos/kovka-42.jpg"
+                   srcset="img/photos/kovka-42-600.webp 600w, img/photos/kovka-42.jpg 1600w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1600" height="1200" alt="Мангал с изогнутым козырьком и декоративной решёткой" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-43.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Установка тёмных ворот с золотистыми коваными элементами">
+              <img src="img/photos/kovka-43.jpg"
+                   srcset="img/photos/kovka-43-600.webp 600w, img/photos/kovka-43.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Установка тёмных ворот с золотистыми коваными элементами" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-44.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Садовая беседка с полукруглой крышей и столиком">
+              <img src="img/photos/kovka-44.jpg"
+                   srcset="img/photos/kovka-44-450.webp 450w, img/photos/kovka-44.jpg 1032w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1032" height="1376" alt="Садовая беседка с полукруглой крышей и столиком" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-45.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Коричневая калитка с ажурным навершием и цветочным узором">
+              <img src="img/photos/kovka-45.jpg"
+                   srcset="img/photos/kovka-45-450.webp 450w, img/photos/kovka-45.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Коричневая калитка с ажурным навершием и цветочным узором" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-46.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Секция ограждения с ромбами и золотистым орнаментом">
+              <img src="img/photos/kovka-46.jpg"
+                   srcset="img/photos/kovka-46-600.webp 600w, img/photos/kovka-46.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Секция ограждения с ромбами и золотистым орнаментом" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-47.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Зелёный козырёк над крыльцом на витых опорах">
+              <img src="img/photos/kovka-47.jpg"
+                   srcset="img/photos/kovka-47-450.webp 450w, img/photos/kovka-47.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Зелёный козырёк над крыльцом на витых опорах" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-48.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Перила с завитками вдоль лестницы из красного кирпича">
+              <img src="img/photos/kovka-48.jpg"
+                   srcset="img/photos/kovka-48-450.webp 450w, img/photos/kovka-48.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Перила с завитками вдоль лестницы из красного кирпича" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.75fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-49.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Кованые элементы навеса на витой опоре">
+              <img src="img/photos/kovka-49.jpg"
+                   srcset="img/photos/kovka-49-450.webp 450w, img/photos/kovka-49.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Кованые элементы навеса на витой опоре" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-50.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Зелёная калитка между столбами из белого кирпича">
+              <img src="img/photos/kovka-50.jpg"
+                   srcset="img/photos/kovka-50-450.webp 450w, img/photos/kovka-50.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Зелёная калитка между столбами из белого кирпича" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-51.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Ворота с рядом кованых колец и золотистыми пиками">
+              <img src="img/photos/kovka-51.jpg"
+                   srcset="img/photos/kovka-51-600.webp 600w, img/photos/kovka-51.jpg 1040w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1040" height="780" alt="Ворота с рядом кованых колец и золотистыми пиками" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-52.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Кованое ограждение открытой террасы, вид изнутри">
+              <img src="img/photos/kovka-52.jpg"
+                   srcset="img/photos/kovka-52-600.webp 600w, img/photos/kovka-52.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Кованое ограждение открытой террасы, вид изнутри" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-53.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Кованое ограждение и витые опоры козырька на крыльце">
+              <img src="img/photos/kovka-53.jpg"
+                   srcset="img/photos/kovka-53-450.webp 450w, img/photos/kovka-53.jpg 768w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="768" height="1024" alt="Кованое ограждение и витые опоры козырька на крыльце" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-54.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Лестничные перила с золотистыми деталями у кирпичного дома">
+              <img src="img/photos/kovka-54.jpg"
+                   srcset="img/photos/kovka-54-450.webp 450w, img/photos/kovka-54.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Лестничные перила с золотистыми деталями у кирпичного дома" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-55.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Зелёные ворота с арочным кованым узором">
+              <img src="img/photos/kovka-55.jpg"
+                   srcset="img/photos/kovka-55-600.webp 600w, img/photos/kovka-55.jpg 1040w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1040" height="780" alt="Зелёные ворота с арочным кованым узором" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-56.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Козырёк и металлические перила над входом в дом">
+              <img src="img/photos/kovka-56.jpg"
+                   srcset="img/photos/kovka-56-450.webp 450w, img/photos/kovka-56.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Козырёк и металлические перила над входом в дом" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-57.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Калитка с фигурным верхом и коваными пиками">
+              <img src="img/photos/kovka-57.jpg"
+                   srcset="img/photos/kovka-57-450.webp 450w, img/photos/kovka-57.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Калитка с фигурным верхом и коваными пиками" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.75fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-58.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Чёрные перила у входа с золотистыми розетками">
+              <img src="img/photos/kovka-58.jpg"
+                   srcset="img/photos/kovka-58-450.webp 450w, img/photos/kovka-58.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Чёрные перила у входа с золотистыми розетками" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-59.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Калитка с коваными завитками и решёткой внизу">
+              <img src="img/photos/kovka-59.jpg"
+                   srcset="img/photos/kovka-59-450.webp 450w, img/photos/kovka-59.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Калитка с коваными завитками и решёткой внизу" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-60.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Кованое ограждение с цветочным узором в мастерской">
+              <img src="img/photos/kovka-60.jpg"
+                   srcset="img/photos/kovka-60-600.webp 600w, img/photos/kovka-60.jpg 1920w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1920" height="1440" alt="Кованое ограждение с цветочным узором в мастерской" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row" style="--columns:0.706481fr 0.75fr 0.75fr">
+            <a class="work-photo" href="img/photos/kovka-61.jpg" style="--ratio:0.706481" aria-label="Увеличить фото. Светлая лестница на металлическом каркасе с перилами">
+              <img src="img/photos/kovka-61.jpg"
+                   srcset="img/photos/kovka-61-450.webp 450w, img/photos/kovka-61.jpg 763w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 29vw, 334px"
+                   width="763" height="1080" alt="Светлая лестница на металлическом каркасе с перилами" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-62.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Зелёные ворота и калитка под деревом">
+              <img src="img/photos/kovka-62.jpg"
+                   srcset="img/photos/kovka-62-450.webp 450w, img/photos/kovka-62.jpg 780w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 31vw, 355px"
+                   width="780" height="1040" alt="Зелёные ворота и калитка под деревом" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-63.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Изогнутые кованые перила с кольцами на лестнице">
+              <img src="img/photos/kovka-63.jpg"
+                   srcset="img/photos/kovka-63-450.webp 450w, img/photos/kovka-63.jpg 780w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 31vw, 355px"
+                   width="780" height="1040" alt="Изогнутые кованые перила с кольцами на лестнице" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-64.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Коричневые ворота и калитка между красно-белыми столбами">
+              <img src="img/photos/kovka-64.jpg"
+                   srcset="img/photos/kovka-64-600.webp 600w, img/photos/kovka-64.jpg 1040w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1040" height="780" alt="Коричневые ворота и калитка между красно-белыми столбами" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-65.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Калитка с высоким арочным навершием">
+              <img src="img/photos/kovka-65.jpg"
+                   srcset="img/photos/kovka-65-450.webp 450w, img/photos/kovka-65.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Калитка с высоким арочным навершием" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-66.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Металлические перила на лестнице и пандусе перед зданием">
+              <img src="img/photos/kovka-66.jpg"
+                   srcset="img/photos/kovka-66-450.webp 450w, img/photos/kovka-66.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Металлические перила на лестнице и пандусе перед зданием" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row" style="--columns:0.75fr 0.75fr 0.75fr">
+            <a class="work-photo" href="img/photos/kovka-67.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Прямой козырёк с ажурными кронштейнами и опорами">
+              <img src="img/photos/kovka-67.jpg"
+                   srcset="img/photos/kovka-67-450.webp 450w, img/photos/kovka-67.jpg 780w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 30vw, 348px"
+                   width="780" height="1040" alt="Прямой козырёк с ажурными кронштейнами и опорами" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-68.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Каркас беседки с полукруглой крышей в мастерской">
+              <img src="img/photos/kovka-68.jpg"
+                   srcset="img/photos/kovka-68-450.webp 450w, img/photos/kovka-68.jpg 1260w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 30vw, 348px"
+                   width="1260" height="1680" alt="Каркас беседки с полукруглой крышей в мастерской" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-69.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Невысокое ограждение крыльца с завитками и ромбами">
+              <img src="img/photos/kovka-69.jpg"
+                   srcset="img/photos/kovka-69-450.webp 450w, img/photos/kovka-69.jpg 780w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 30vw, 348px"
+                   width="780" height="1040" alt="Невысокое ограждение крыльца с завитками и ромбами" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row" style="--columns:0.75fr 0.75fr 0.895833fr">
+            <a class="work-photo" href="img/photos/kovka-70.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Ворота с волнообразным верхом и кованой калиткой">
+              <img src="img/photos/kovka-70.jpg"
+                   srcset="img/photos/kovka-70-450.webp 450w, img/photos/kovka-70.jpg 780w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 28vw, 327px"
+                   width="780" height="1040" alt="Ворота с волнообразным верхом и кованой калиткой" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-71.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Арочный зелёный козырёк над входной дверью">
+              <img src="img/photos/kovka-71.jpg"
+                   srcset="img/photos/kovka-71-450.webp 450w, img/photos/kovka-71.jpg 780w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 28vw, 327px"
+                   width="780" height="1040" alt="Арочный зелёный козырёк над входной дверью" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-72.jpg" style="--ratio:0.895833" aria-label="Увеличить фото. Поворотная лестница на центральном металлическом косоуре">
+              <img src="img/photos/kovka-72.jpg"
+                   srcset="img/photos/kovka-72-450.webp 450w, img/photos/kovka-72.jpg 688w"
+                   sizes="(max-width: 700px) 32vw, (max-width: 1160px) 34vw, 390px"
+                   width="688" height="768" alt="Поворотная лестница на центральном металлическом косоуре" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-73.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Распашные ворота с полукруглыми створками у дома">
+              <img src="img/photos/kovka-73.jpg"
+                   srcset="img/photos/kovka-73-600.webp 600w, img/photos/kovka-73.jpg 1600w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1600" height="1200" alt="Распашные ворота с полукруглыми створками у дома" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-74.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Ограждение площадки под навесом с золотистыми вставками">
+              <img src="img/photos/kovka-74.jpg"
+                   srcset="img/photos/kovka-74-450.webp 450w, img/photos/kovka-74.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Ограждение площадки под навесом с золотистыми вставками" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-75.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Кованое ограждение внутренней поворотной лестницы">
+              <img src="img/photos/kovka-75.jpg"
+                   srcset="img/photos/kovka-75-450.webp 450w, img/photos/kovka-75.jpg 1440w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1440" height="1920" alt="Кованое ограждение внутренней поворотной лестницы" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.75fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-76.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Перила с коваными кольцами по краям широкой лестницы">
+              <img src="img/photos/kovka-76.jpg"
+                   srcset="img/photos/kovka-76-450.webp 450w, img/photos/kovka-76.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Перила с коваными кольцами по краям широкой лестницы" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-77.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Створка коричневых ворот с коваными элементами">
+              <img src="img/photos/kovka-77.jpg"
+                   srcset="img/photos/kovka-77-450.webp 450w, img/photos/kovka-77.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Створка коричневых ворот с коваными элементами" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-78.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Въездные ворота и калитка с золотистыми завитками">
+              <img src="img/photos/kovka-78.jpg"
+                   srcset="img/photos/kovka-78-600.webp 600w, img/photos/kovka-78.jpg 1040w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1040" height="780" alt="Въездные ворота и калитка с золотистыми завитками" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.75fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-79.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Ворота с узорчатой верхней частью во дворе дома">
+              <img src="img/photos/kovka-79.jpg"
+                   srcset="img/photos/kovka-79-450.webp 450w, img/photos/kovka-79.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Ворота с узорчатой верхней частью во дворе дома" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-80.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Навес с металлическим ограждением вдоль площадки">
+              <img src="img/photos/kovka-80.jpg"
+                   srcset="img/photos/kovka-80-450.webp 450w, img/photos/kovka-80.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Навес с металлическим ограждением вдоль площадки" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-81.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Секция ограждения с витыми стойками в цехе">
+              <img src="img/photos/kovka-81.jpg"
+                   srcset="img/photos/kovka-81-600.webp 600w, img/photos/kovka-81.jpg 1040w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1040" height="780" alt="Секция ограждения с витыми стойками в цехе" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+      <template data-work-batch>
+        <div class="work-batch">
+          <div class="work-row has-wide" style="--columns:1.33333fr 0.75fr 0.75fr">
+            <a class="work-photo is-wide" href="img/photos/kovka-82.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Металлическое основание с кованым бортиком">
+              <img src="img/photos/kovka-82.jpg"
+                   srcset="img/photos/kovka-82-600.webp 600w, img/photos/kovka-82.jpg 1040w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 42vw, 491px"
+                   width="1040" height="780" alt="Металлическое основание с кованым бортиком" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-83.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Ажурная панель на сборочном столе в мастерской">
+              <img src="img/photos/kovka-83.jpg"
+                   srcset="img/photos/kovka-83-450.webp 450w, img/photos/kovka-83.jpg 1200w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="1200" height="1600" alt="Ажурная панель на сборочном столе в мастерской" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-84.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Синие ворота и калитка с коваными навершиями">
+              <img src="img/photos/kovka-84.jpg"
+                   srcset="img/photos/kovka-84-450.webp 450w, img/photos/kovka-84.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 24vw, 276px"
+                   width="780" height="1040" alt="Синие ворота и калитка с коваными навершиями" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide" style="--columns:0.75fr 0.666667fr 1.33333fr">
+            <a class="work-photo" href="img/photos/kovka-85.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Металлическая рама с фигурным верхом в мастерской">
+              <img src="img/photos/kovka-85.jpg"
+                   srcset="img/photos/kovka-85-450.webp 450w, img/photos/kovka-85.jpg 1200w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 25vw, 285px"
+                   width="1200" height="1600" alt="Металлическая рама с фигурным верхом в мастерской" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-86.jpg" style="--ratio:0.666667" aria-label="Увеличить фото. Мангал на колёсах с арочной крышей">
+              <img src="img/photos/kovka-86.jpg"
+                   srcset="img/photos/kovka-86-450.webp 450w, img/photos/kovka-86.jpg 512w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 22vw, 253px"
+                   width="512" height="768" alt="Мангал на колёсах с арочной крышей" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-87.jpg" style="--ratio:1.33333" aria-label="Увеличить фото. Фрагмент ограждения с витой стойкой и завитками в цехе">
+              <img src="img/photos/kovka-87.jpg"
+                   srcset="img/photos/kovka-87-600.webp 600w, img/photos/kovka-87.jpg 1040w"
+                   sizes="(max-width: 700px) 90vw, (max-width: 1160px) 44vw, 506px"
+                   width="1040" height="780" alt="Фрагмент ограждения с витой стойкой и завитками в цехе" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="work-row has-wide detail-row" style="--columns:0.75fr 0.960497fr 1.21622fr">
+            <a class="work-photo" href="img/photos/kovka-88.jpg" style="--ratio:0.75" aria-label="Увеличить фото. Ограждение террасы под навесом с кованым орнаментом">
+              <img src="img/photos/kovka-88.jpg"
+                   srcset="img/photos/kovka-88-450.webp 450w, img/photos/kovka-88.jpg 780w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 23vw, 268px"
+                   width="780" height="1040" alt="Ограждение террасы под навесом с кованым орнаментом" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo" href="img/photos/kovka-89.jpg" style="--ratio:0.960497;--focus:50% 31%" data-inset="5.55% 0 12.4%" aria-label="Увеличить фото. Кованые кронштейны, витые опоры и перила крыльца">
+              <img src="img/photos/kovka-89.jpg"
+                   srcset="img/photos/kovka-89-450.webp 450w, img/photos/kovka-89.jpg 851w"
+                   sizes="(max-width: 700px) 45vw, (max-width: 1160px) 30vw, 343px"
+                   width="851" height="1080" alt="Кованые кронштейны, витые опоры и перила крыльца" loading="lazy" decoding="async">
+            </a>
+            <a class="work-photo is-wide" href="img/photos/kovka-90.jpg" style="--ratio:1.21622" data-inset="31.5% 0" aria-label="Увеличить фото. Полукруглый козырёк на ажурных кронштейнах над дверью">
+              <img src="img/photos/kovka-90.jpg"
+                   width="720" height="1600" alt="Полукруглый козырёк на ажурных кронштейнах над дверью" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </template>
+    </div>
+    <div class="work-more" hidden>
+      <button type="button" class="btn btn-outline" aria-controls="metal-gallery">
+        Показать больше работ
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <span class="work-status" role="status" aria-atomic="true"></span>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section style="background:var(--white);">
+  <div class="wrap">
+    <h2 style="margin-bottom:0.65rem;">От заявки до готового изделия</h2>
+    <p class="lead">Простой процесс без лишних шагов. Большинство вопросов решаем по телефону.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Заявка</h3>
+        <p>Позвоните или напишите. Опишите задачу - своими словами, без технических терминов.</p>
+      </div>
+      <div class="step">
+        <h3>Замер и эскиз</h3>
+        <p>Выезжаем на объект, замеряем. Если нет эскиза - разрабатываем сами, показываем согласование.</p>
+      </div>
+      <div class="step">
+        <h3>Договор</h3>
+        <p>Фиксируем стоимость, сроки и объём работ. Работаем официально - договор, расписка, акт.</p>
+      </div>
+      <div class="step">
+        <h3>Производство</h3>
+        <p>Изготавливаем на собственном оборудовании. Сроки - от нескольких дней, зависят от сложности.</p>
+      </div>
+      <div class="step">
+        <h3>Монтаж и сдача</h3>
+        <p>Устанавливаем на объекте, сдаём по акту. Гарантия на все изделия и монтаж.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ КОНТАКТЫ + КАРТА ════════════════════════════════════════════ -->
+<section style="background:var(--black);padding:5rem 0;">
+  <div class="wrap">
+    <h2 style="color:var(--white);margin-bottom:2rem;">Контакты</h2>
+
+    <!-- Карта во всю ширину -->
+    <div class="site-map">
+      <iframe
+        title="Яндекс Карты, СтройЯрд, село Сеченово, переулок Восточный, 8А"
+        src="https://yandex.ru/map-widget/v1/?ll=45.904836%2C55.231232&amp;z=16&amp;pt=45.904836,55.231232,pm2rdl"
+        width="100%" height="100%"
+        allowfullscreen></iframe>
+    </div>
+
+    <!-- Контакты в строку -->
+    <div class="contacts-row" style="gap:1px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.08);">
+
+      <div style="padding:1.75rem;background:#1A1A18;">
+        <h3 class="contact-heading">Адрес</h3>
+        <p style="font-size:0.95rem;font-weight:500;color:#fff;margin-bottom:0.25rem;">с. Сеченово,<br>пер. Восточный, 8А</p>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);">Нижегородская обл.,<br>Сеченовский р-н</p>
+      </div>
+
+      <div style="padding:1.75rem;background:#1A1A18;">
+        <h3 class="contact-heading">Телефоны</h3>
+        <div style="margin-top:0.5rem;">
+          <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.45rem;white-space:nowrap;">
+            <a href="tel:+79200181307" style="font-size:0.95rem;font-weight:600;color:#fff;transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#fff'">+7 (920) 018-13-07</a>
+            <a href="https://max.ru/+79200181307" title="Написать в Макс" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:7px;text-decoration:none;flex-shrink:0;overflow:hidden;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'"><img src="img/max-icon.svg" width="36" height="36" alt="Макс" style="display:block;width:100%;height:100%;border-radius:8px;"></a>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.45rem;white-space:nowrap;">
+            <a href="tel:+79027845428" style="font-size:0.95rem;font-weight:600;color:#fff;transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#fff'">+7 (902) 784-54-28</a>
+            <a href="https://max.ru/+79027845428" title="Написать в Макс" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:7px;text-decoration:none;flex-shrink:0;overflow:hidden;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'"><img src="img/max-icon.svg" width="36" height="36" alt="Макс" style="display:block;width:100%;height:100%;border-radius:8px;"></a>
+          </div>
+        </div>
+      </div>
+
+      <div style="padding:1.75rem;background:#1A1A18;">
+        <h3 class="contact-heading">Связаться</h3>
+        <div style="display:flex;gap:0.5rem;margin-top:0.5rem;">
+          <a href="https://t.me/+79027845428" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:#229ED9;color:#fff;text-decoration:none;flex-shrink:0;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.22 13.6l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.928.959z"/></svg></a>
+          <a href="mailto:mamleyka@mail.ru"  style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:#6B6860;color:#fff;text-decoration:none;flex-shrink:0;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        </div>
+      </div>
+
+      <div style="padding:1.75rem;background:#1A1A18;">
+        <h3 class="contact-heading">График</h3>
+        <p style="font-size:0.95rem;color:#fff;margin-bottom:0.25rem;margin-top:0.5rem;">Пн-Вс, 08:00-19:00</p>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);">Связь до 20:00</p>
+        <a href="/kontakty" style="display:inline-block;margin-top:0.75rem;font-size:0.82rem;color:var(--gold);">Все контакты →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Строй<span>Ярд</span></div>
+        <p class="footer-desc">Производство кованых изделий, витой трубы и пластиковых окон. С. Сеченово, Нижегородская область. ИП Лутохин С.И.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Направления</h4>
+        <ul>
+          <li><a href="/kovka">Кованые изделия</a></li>
+          <li><a href="/vitaya-truba">Витая труба</a></li>
+          <li><a href="/plastikovyye-okna">Пластиковые окна</a></li>
+          <li><a href="/kontakty">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="tel:+79201813070">+7 (920) 018-13-07</a></li>
+          <li><a href="tel:+79027845428">+7 (902) 784-54-28</a></li>
+          <li><a href="mailto:mamleyka@mail.ru">mamleyka@mail.ru</a></li>
+          <li style="color:rgba(255,255,255,0.3); margin-top:0.5rem;">с. Сеченово, пер. Восточный, 8А</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-credits"><span>© 2025 ИП Лутохин С.И.</span> <span>stroyyard.ru</span></span>
+      <a href="#top">↑ Наверх</a>
+    </div>
+  </div>
+</footer>
+<script>
+  // Mark active nav link
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    if (a.dataset.page === 'forging') a.classList.add('active');
+  });
+</script>
+<script>
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  // Close on link click
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      burger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+</script>
+</body>
+</html>
