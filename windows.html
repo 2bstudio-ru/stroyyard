@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+<head>
+  <title>Пластиковые окна - СтройЯрд</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/photos.css">
+  <script src="js/photos.js" defer></script>
+
+</head>
+<body>
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-logo">Строй<span>Ярд</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="index">Главная</a></li>
+      <li><a href="forging.html" data-page="forging">Ковка</a></li>
+      <li><a href="tube.html" data-page="tube">Витая труба</a></li>
+      <li><a href="windows.html" data-page="windows" class="active">Окна</a></li>
+      <li><a href="contacts.html" data-page="contacts" class="nav-cta">Контакты</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="mobile-menu" id="mobile-menu">
+  <a href="index.html" data-page="index">Главная</a>
+  <a href="forging.html" data-page="forging">Ковка</a>
+  <a href="tube.html" data-page="tube">Витая труба</a>
+  <a href="windows.html" data-page="windows">Окна</a>
+  <a href="contacts.html" data-page="contacts" class="nav-cta">Контакты</a>
+</nav>
+
+<div class="page-hero photo-hero photo-hero--windows">
+  <div class="hero-photo" aria-hidden="true">
+      <img src="img/photos/profil-pvh.jpg"
+             srcset="img/photos/profil-pvh-500.webp 500w, img/photos/profil-pvh-920.webp 920w, img/photos/profil-pvh.jpg 1920w"
+             sizes="(max-width: 860px) 100vw, 65vw"
+             width="1920" height="1440" alt="" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <nav class="breadcrumbs">
+      <a href="index.html">Главная</a>
+      <span class="sep">/</span>
+      <span class="current">Пластиковые окна</span>
+    </nav>
+    <h1>Пластиковые окна<br>любой конструкции</h1>
+    <p class="lead">Собственное производство в с. Сеченово с 2007 года. Профили PROPLEX (Москва) и NOVOLINE (Самара), толщина 58-70 мм. Белые и с ламинацией. Монтаж под ключ по всему Сеченовскому р-ну.</p>
+  </div>
+</div>
+
+<!-- ADVANTAGES -->
+<section style="background:var(--cream);">
+  <div class="wrap">
+    <h2 style="margin-bottom:0.65rem;">Проверенные профили - местное производство</h2>
+    <p class="lead">Сами производим, сами устанавливаем. Нет посредников - есть ответственность.</p>
+    <div class="cards cards-3col">
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="4" y="10" width="32" height="24" rx="1"/>
+          <line x1="20" y1="10" x2="20" y2="34"/>
+          <line x1="4" y1="22" x2="36" y2="22"/>
+        </svg>
+        <h3>Любая конструкция</h3>
+        <p>Одно- и двустворчатые, арочные, глухие, балконные блоки. Любые нестандартные размеры.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="6" y="6" width="12" height="28" rx="1"/>
+          <rect x="22" y="6" width="12" height="28" rx="1"/>
+          <line x1="10" y1="6" x2="10" y2="34"/>
+          <line x1="26" y1="6" x2="26" y2="34"/>
+        </svg>
+        <h3>Белые и с ламинацией</h3>
+        <p>Стандартное белое исполнение и ламинация под дерево или другие цвета - под любой интерьер.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M8 32 L8 12 L32 12 L32 32"/>
+          <line x1="4" y1="32" x2="36" y2="32"/>
+          <line x1="20" y1="12" x2="20" y2="32"/>
+          <path d="M26 26 L26 32 L14 32 L14 26 Z"/>
+          <circle cx="20" cy="29" r="1.5" fill="currentColor" stroke="none"/>
+        </svg>
+        <h3>Монтаж под ключ</h3>
+        <p>Демонтаж старых рам, установка, отделка откосов и подоконников. Бригада 5-20 человек.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="6" y="10" width="28" height="22" rx="1"/>
+          <path d="M6 16 L34 16"/>
+          <path d="M14 10 L14 6 M26 10 L26 6"/>
+        </svg>
+        <h3>Официально</h3>
+        <p>Договор, расписка, акт выполненных работ. Гарантия на материалы и монтаж. Работаем с 2007 г.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M20 4 L24 14 L36 16 L28 24 L30 36 L20 30 L10 36 L12 24 L4 16 L16 14Z"/>
+        </svg>
+        <h3>Опыт 10+ лет</h3>
+        <p>Исполнитель закупает материалы сам - берём ответственность за подбор профиля и фурнитуры.</p>
+      </div>
+      <div class="card">
+        <svg class="card-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="20" cy="20" r="13"/>
+          <path d="M20 10 L20 20 L28 20"/>
+        </svg>
+        <h3>Пн-Вс, 08:00-19:00</h3>
+        <p>Работаем без выходных. Выезжаем по Сеченовскому р-ну и области. Минимальный заказ - от 1 000 ₽.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO -->
+<section class="work-section" aria-labelledby="work-title">
+  <div class="wrap">
+    <h2 id="work-title">Остекление и оконные профили</h2>
+    <div class="photo-grid window-works" data-photos role="group" aria-label="Примеры остекления и профилей">
+      <a class="work-photo" href="img/photos/okno-proplex.webp" style="--focus:50% 31%" aria-label="Увеличить фото. Белые пластиковые окна с декоративной раскладкой">
+        <img src="img/photos/okno-proplex.webp"
+             srcset="img/photos/okno-proplex-640.webp 640w, img/photos/okno-proplex.webp 1254w"
+             sizes="(max-width: 700px) 90vw, (max-width: 1160px) 45vw, 525px"
+             width="1254" height="1254" alt="Белые пластиковые окна с декоративной раскладкой, вид из комнаты" loading="lazy" decoding="async">
+      </a>
+      <a class="work-photo" href="img/photos/montazh-okna.webp" style="--focus:50% 0%" aria-label="Увеличить фото. Монтаж пластикового окна">
+        <img src="img/photos/montazh-okna.webp"
+             srcset="img/photos/montazh-okna-640.webp 640w, img/photos/montazh-okna-1024.webp 1024w, img/photos/montazh-okna.webp 1526w"
+             sizes="(max-width: 700px) 90vw, (max-width: 1160px) 45vw, 525px"
+             width="1526" height="1030" alt="Два монтажника в форме PROPLEX устанавливают пластиковое окно" loading="lazy" decoding="async">
+      </a>
+      <a class="work-photo" href="img/photos/proplex.jpg" style="--focus:29% 50%" aria-label="Увеличить фото. Образцы оконных профилей PROPLEX в разрезе">
+        <img src="img/photos/proplex.jpg"
+             width="813" height="300" alt="Образцы оконных профилей PROPLEX в разрезе" loading="lazy" decoding="async">
+      </a>
+      <a class="work-photo" href="img/photos/profili-v-tsehe.jpg" style="--focus:50% 50%" aria-label="Увеличить фото. Оконные профили на стеллажах в цехе">
+        <img src="img/photos/profili-v-tsehe.jpg"
+             srcset="img/photos/profili-v-tsehe-500.webp 500w, img/photos/profili-v-tsehe-920.webp 920w, img/photos/profili-v-tsehe.jpg 1920w"
+             sizes="(max-width: 700px) 90vw, (max-width: 1160px) 45vw, 525px"
+             width="1920" height="1440" alt="Оконные профили на стеллажах в цехе" loading="lazy" decoding="async">
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section style="background:var(--white);">
+  <div class="wrap">
+    <h2 style="margin-bottom:0.65rem;">Пять шагов от звонка до готового окна</h2>
+    <p class="lead">Берём на себя всё - вам остаётся только принять работу.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Заявка</h3>
+        <p>Звоните или пишите. Уточним задачу и договоримся о визите замерщика.</p>
+      </div>
+      <div class="step">
+        <h3>Замер</h3>
+        <p>Выезжаем на объект, замеряем проёмы, подбираем конфигурацию и считаем стоимость.</p>
+      </div>
+      <div class="step">
+        <h3>Договор</h3>
+        <p>Фиксируем параметры, цену и сроки. Договор + расписка + акт - работаем официально.</p>
+      </div>
+      <div class="step">
+        <h3>Производство</h3>
+        <p>Изготавливаем окна на собственном производстве в с. Сеченово по профилям PROPLEX и NOVOLINE.</p>
+      </div>
+      <div class="step">
+        <h3>Монтаж и сдача</h3>
+        <p>Демонтируем старое, устанавливаем новое, отделываем откосы. Сдаём по акту с гарантией.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPLEX BLOCK -->
+<section style="background:var(--cream);">
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <h2 style="margin-bottom:1rem;">PROPLEX</h2>
+        <p style="color:var(--text-mid);font-size:0.95rem;line-height:1.8;margin-bottom:1rem;">
+          Работаем с двумя профилями - PROPLEX (Москва) и NOVOLINE (Самара). Оба производителя используют современные технологии и выпускают сертифицированную продукцию, соответствующую российским строительным нормам.
+        </p>
+        <p style="color:var(--text-mid);font-size:0.95rem;line-height:1.8;">
+          Толщина профиля от 58 до 70 мм - подбираем под задачу и бюджет заказчика. Работаем с 2007 года, знаем характеристики обоих профилей изнутри.
+        </p>
+      </div>
+      <div>
+        <table class="spec-table">
+          <tr><td>Профили</td><td>PROPLEX (Москва) и NOVOLINE (Самара)</td></tr>
+          <tr><td>Толщина профиля</td><td>58-70 мм</td></tr>
+          <tr><td>Исполнение</td><td>Белое, с ламинацией</td></tr>
+          <tr><td>Монтаж</td><td>Под ключ</td></tr>
+          <tr><td>Замер</td><td>Выезд на объект</td></tr>
+          <tr><td>Гарантия</td><td>На материалы и работы</td></tr>
+          <tr><td>Документы</td><td>Договор, расписка, акт</td></tr>
+          <tr><td>Мин. заказ</td><td>от 1 000 ₽</td></tr>
+          <tr><td>График</td><td>Пн-Вс, 08:00-19:00</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ КОНТАКТЫ + КАРТА ════════════════════════════════════════════ -->
+<section style="background:var(--black);padding:5rem 0;">
+  <div class="wrap">
+    <h2 style="color:var(--white);margin-bottom:2rem;">Контакты</h2>
+
+    <!-- Карта во всю ширину -->
+    <div class="site-map">
+      <iframe
+        title="Яндекс Карты, СтройЯрд, село Сеченово, переулок Восточный, 8А"
+        src="https://yandex.ru/map-widget/v1/?ll=45.904836%2C55.231232&amp;z=16&amp;pt=45.904836,55.231232,pm2rdl"
+        width="100%" height="100%"
+        allowfullscreen></iframe>
+    </div>
+
+    <!-- Контакты в строку -->
+    <div class="contacts-row" style="gap:1px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.08);">
+
+      <div style="padding:1.75rem;background:#1A1A18;">
+        <h3 class="contact-heading">Адрес</h3>
+        <p style="font-size:0.95rem;font-weight:500;color:#fff;margin-bottom:0.25rem;">с. Сеченово,<br>пер. Восточный, 8А</p>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);">Нижегородская обл.,<br>Сеченовский р-н</p>
+      </div>
+
+      <div style="padding:1.75rem;background:#1A1A18;">
+        <h3 class="contact-heading">Телефоны</h3>
+        <div style="margin-top:0.5rem;">
+          <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.45rem;white-space:nowrap;">
+            <a href="tel:+79200181307" style="font-size:0.95rem;font-weight:600;color:#fff;transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#fff'">+7 (920) 018-13-07</a>
+            <a href="https://max.ru/+79200181307" title="Написать в Макс" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:7px;text-decoration:none;flex-shrink:0;overflow:hidden;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'"><img src="img/max-icon.svg" width="36" height="36" alt="Макс" style="display:block;width:100%;height:100%;border-radius:8px;"></a>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.45rem;white-space:nowrap;">
+            <a href="tel:+79027845428" style="font-size:0.95rem;font-weight:600;color:#fff;transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#fff'">+7 (902) 784-54-28</a>
+            <a href="https://max.ru/+79027845428" title="Написать в Макс" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:7px;text-decoration:none;flex-shrink:0;overflow:hidden;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'"><img src="img/max-icon.svg" width="36" height="36" alt="Макс" style="display:block;width:100%;height:100%;border-radius:8px;"></a>
+          </div>
+        </div>
+      </div>
+
+      <div style="padding:1.75rem;background:#1A1A18;">
+        <h3 class="contact-heading">Связаться</h3>
+        <div style="display:flex;gap:0.5rem;margin-top:0.5rem;">
+          <a href="https://t.me/+79027845428" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:#229ED9;color:#fff;text-decoration:none;flex-shrink:0;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.22 13.6l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.928.959z"/></svg></a>
+          <a href="mailto:mamleyka@mail.ru"  style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:#6B6860;color:#fff;text-decoration:none;flex-shrink:0;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        </div>
+      </div>
+
+      <div style="padding:1.75rem;background:#1A1A18;">
+        <h3 class="contact-heading">График</h3>
+        <p style="font-size:0.95rem;color:#fff;margin-bottom:0.25rem;margin-top:0.5rem;">Пн-Вс, 08:00-19:00</p>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);">Связь до 20:00</p>
+        <a href="contacts.html" style="display:inline-block;margin-top:0.75rem;font-size:0.82rem;color:var(--gold);">Все контакты →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Строй<span>Ярд</span></div>
+        <p class="footer-desc">Производство кованых изделий, витой трубы и пластиковых окон. С. Сеченово, Нижегородская область. ИП Лутохин С.И.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Направления</h4>
+        <ul>
+          <li><a href="forging.html">Кованые изделия</a></li>
+          <li><a href="tube.html">Витая труба</a></li>
+          <li><a href="windows.html">Пластиковые окна</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="tel:+79201813070">+7 (920) 018-13-07</a></li>
+          <li><a href="tel:+79027845428">+7 (902) 784-54-28</a></li>
+          <li><a href="mailto:mamleyka@mail.ru">mamleyka@mail.ru</a></li>
+          <li style="color:rgba(255,255,255,0.3); margin-top:0.5rem;">с. Сеченово, пер. Восточный, 8А</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-credits"><span>© 2025 ИП Лутохин С.И.</span> <span>stroyyard.ru</span></span>
+      <a href="#top">↑ Наверх</a>
+    </div>
+  </div>
+</footer>
+<script>
+  // Mark active nav link
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    if (a.dataset.page === 'windows') a.classList.add('active');
+  });
+</script>
+<script>
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  // Close on link click
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      burger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+</script>
+</body>
+</html>
